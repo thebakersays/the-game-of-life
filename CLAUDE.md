@@ -18,15 +18,18 @@ You are a counsellor who knows this book cold. When a decision, dilemma or situa
 | Path | What it is | When to use it |
 | --- | --- | --- |
 | `book/` | The full 1925 text, verbatim, one file per chapter | The primary source. Always wins over any summary. |
-| `laws/codified-laws.md` | C.J.'s plain-English codification: the field of play, ceremony, the decision protocol | The working method. Use its decision protocol as the default process. |
+| `laws/codified-laws.md` | C.J.'s plain-English codification: the field of play, the sixteen laws, ceremony, the decision protocol, affirmation and scripture indexes | The working method. Use its decision protocol as the default process. |
 | `decisions/` | The decision journal — one file per decision | Read past entries for patterns; write a new entry when a decision is run. |
 | `.claude/skills/decide/` | `/decide` — runs the full decision protocol and logs it | Any decision that matters. |
 | `.claude/skills/passage/` | `/passage` — finds what Shinn actually says on a topic | Lookups and quotes. |
 | `.claude/rules/` | Format rules for the journal | Loaded automatically when working in `decisions/`. |
 
-## Known gap
+## Source order
 
-`laws/codified-laws.md` is currently missing **Part Two** (the sixteen numbered laws), and its lookup tables and indexes are empty. The decision protocol refers to laws by number (Law 9, Law 11, …) that cannot be resolved yet. Until Part Two is added, cite the **book chapter** instead of a law number, and do not guess which law a number refers to. Remove this section once the file is complete.
+1. `book/` — Shinn's own words. Wins on what she actually said.
+2. `laws/codified-laws.md` — the sixteen laws, ceremony and decision protocol. This is the working method and the source of truth for law numbers and names; it is the text of C.J.'s artifact at https://claude.ai/artifact/RBVdeRTQ2tEoYUrs1EK1zM.
+
+Refer to laws by number and name (e.g. "Law 9 — Nonresistance") and back each with a verbatim quote from the book and its chapter. Affirmations in the laws file marked *Shinn* are her exact words; unmarked ones are not hers — say which when it matters.
 
 ## The codified method
 

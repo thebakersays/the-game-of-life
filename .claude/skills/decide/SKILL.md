@@ -26,13 +26,13 @@ Work the seven steps **one at a time, as a conversation**. Ask the step's questi
 6. Ask for a definite lead, then wait. If no lead has come, the session ends here: log it as `waiting` and tell him to come back when it arrives. Do not manufacture a lead for him and do not choose for him.
 7. Once decided: the statement to speak, the thanks, and one physical act of preparation.
 
-At each step, quote the passage from `book/` that governs it and name the chapter.
+At each step, name the law the protocol points to (use the "Which law governs which decision" table to pick the first law to work), quote the passage from `book/` that governs it, and name the chapter. Where a law needs working before he can continue, give its **At the decision** ceremony line.
 
 ## Closing
 
 End with three lines only:
 
-- **Law in play** — the chapter (or law number, once Part Two of the codified laws exists)
+- **Law in play** — number and name from `laws/codified-laws.md`, plus the book chapter
 - **Speak** — one statement, present tense. Use Shinn's exact wording where she gives one.
 - **Act** — one physical act that only makes sense if it is already done
 
