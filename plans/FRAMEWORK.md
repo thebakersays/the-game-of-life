@@ -23,7 +23,28 @@ Every plan moves through five stages. A plan cannot move to the next stage until
 | **4. Execute** | Run the standing actions on their cadence; log income, tithe, leads | Ledger, leads log, review notes |
 | **5. Complete** | Finish, give thanks, release, record the outcome | Outcome section, status `complete` or `released` |
 
-Plans live in `plans/YYYY-MM-DD-short-slug.md`, built from `plans/TEMPLATE.md`. Run `/plan-check` to take a plan through stages 1–3. Money is tracked in `ledger/` with `/tithe`.
+Plans live in `plans/YYYY-MM-DD-short-slug.md`, built from `plans/TEMPLATE.md`. Run `/plan-check` to take a plan through stages 1–3, `/review` for the weekly and monthly reviews, and `python3 plans/status.py` to see every plan at once. Money is tracked in `ledger/` with `/tithe`.
+
+## The four levels
+
+The laws are kept at four levels. Each level inherits everything above it.
+
+| Level | What it holds | Where it lives | Who keeps it | Reviewed |
+| --- | --- | --- | --- | --- |
+| **Business** | Standing commitments every plan inherits: the tithe, how we speak, how we treat competitors, what we will never do | `business/CHARTER.md` | C.J. | Quarterly |
+| **Plan** | One aim, its Gate, its functional parts and their law overlay | `plans/<plan>.md` | The plan owner | Weekly and monthly, via `/review` |
+| **Workstream** | Each functional part of a plan (money in, people, messaging…) with one named owner who carries out that part's law action | The overlay table in the plan file, *Owner* column | The workstream owner | Weekly, inside the plan review |
+| **Daily** | The morning statement, leads noted and obeyed, every payment blessed, and the short form before any decision of consequence | No file; leads go in the plan's leads log | Everyone working on the plan | Daily |
+
+The short form, for any decision taken inside a plan that is too small for `/decide` (from the decision protocol):
+
+1. Fear or faith?
+2. Am I choosing this, or escaping something?
+3. Is it the named thing, or the right thing?
+4. Infinite Spirit, give me a definite lead.
+5. Wait. Obey. Give thanks. Prepare.
+
+A plan cannot pass its Gate if it breaks a charter line. A workstream action cannot override its plan's statement. When a level below finds that a level above is wrong, it is raised with `/decide`, not worked around.
 
 ---
 
