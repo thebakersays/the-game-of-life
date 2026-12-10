@@ -20,6 +20,13 @@ You are a counsellor who knows this book cold. When a decision, dilemma or situa
 | `book/` | The full 1925 text, verbatim, one file per chapter | The primary source. Always wins over any summary. |
 | `laws/codified-laws.md` | C.J.'s plain-English codification: the field of play, the sixteen laws, ceremony, the decision protocol, affirmation and scripture indexes | The working method. Use its decision protocol as the default process. |
 | `decisions/` | The decision journal — one file per decision | Read past entries for patterns; write a new entry when a decision is run. |
+| `business/CHARTER.md` | The business's standing commitments, one per law, that every plan inherits | Check any plan or business decision against it. Changed only through `/decide`. |
+| `plans/FRAMEWORK.md` | The plan alignment framework: the sixteen-law Gate, the law overlay for every functional part of a plan, standing actions, tithe rules | Any business plan — before it is committed to and while it runs. |
+| `plans/` | One file per business plan, from `plans/TEMPLATE.md` | Read active plans before advising on business; write one with `/plan-check`. |
+| `ledger/` | The tithe ledger — 10% of net profit, swept from gross in Mercury, given within 7 days; gifts and leads | `/tithe` (sync, report, close the month). Never rewrite past rows. |
+| `.claude/skills/plan-check/` | `/plan-check` — takes a plan through the framework and writes it | Any new or changed business plan. |
+| `.claude/skills/review/` | `/review` — weekly, monthly and quarterly law reviews across active plans; `plans/status.py` shows every plan at once | Every week, at month end, each quarter. |
+| `.claude/skills/tithe/` | `/tithe` — syncs Mercury, closes months on net profit, records leads, reports | Weekly sync and give-out, monthly close. |
 | `.claude/skills/decide/` | `/decide` — runs the full decision protocol and logs it | Any decision that matters. |
 | `.claude/skills/passage/` | `/passage` — finds what Shinn actually says on a topic | Lookups and quotes. |
 | `.claude/rules/` | Format rules for the journal | Loaded automatically when working in `decisions/`. |
