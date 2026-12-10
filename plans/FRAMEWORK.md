@@ -88,9 +88,9 @@ Every plan covers these parts. For each part the plan file records the action an
 | --- | --- | --- | --- |
 | **Objective** | 14, 15, 1 | Stage 1 statement. Divine Design check: does this use our talent? Hold one picture of it finished. | Plan file |
 | **Offer & price** | 4, 3, 16 | Price that is "perfect service for perfect pay": nothing we would resent paying ourselves (applied). We love what we sell. | Plan file |
-| **Money in** (revenue, funding) | 8, 6 | Sum, date and qualifiers stated; channel not specified. **Every receipt is logged and tithed.** | `ledger/income.csv` |
+| **Money in** (revenue, funding) | 8, 6 | Sum, date and qualifiers stated; channel not specified. **Every receipt has its share set apart for the tithe the moment it lands** (Mercury auto-transfer). | `ledger/income.csv` (Mercury sync) |
 | **Money out** (costs, spend) | 7, 6 | Every bill paid with a blessing. Spend the plan needs is spent fearlessly, with wisdom — not trimmed by fear. | Plan file budget; weekly review |
-| **The tithe** | 6 | One-tenth of income, given with love, to recipients chosen by lead. | `ledger/allocations.csv` |
+| **The tithe** | 6 | One-tenth of net profit, set apart from gross as it lands, given out within 7 days, with love, to recipients chosen by lead. | `ledger/` (sweeps, allocations, months) |
 | **People** (team, partners, customers) | 16, 4, 9 | Salute the divinity in each. No condemnation, in speech or in private. Difficult people blessed by name, not managed around. | Weekly review |
 | **Competitors** | 9, 4 | Bless them by name. Be willing not to win a deal if it is not the divine idea. No disparagement. | Weekly review |
 | **Messaging & marketing** | 2, 4 | Words used only to heal, bless or prosper. No fear-selling — urgency built on the buyer's fear sends fear out, and fear comes back (applied, Law 4). | Plan file; copy reviewed against it |
@@ -131,7 +131,7 @@ These run for the life of every active plan. They are what "following the laws" 
 
 ### On every receipt of money — Laws 6, 8, 12
 
-1. Log it in `ledger/income.csv` the day it lands (`/tithe in`). The tithe due is calculated automatically.
+1. Nothing to do by hand: Mercury's auto-transfer rule moves the set-aside share into the Tithe account as the money lands, and the weekly sync records the receipt in `ledger/income.csv`. (Money received outside Mercury: `/tithe in`.)
 2. Say once: *“I now thank God the Giver for God the Gift.”* (Shinn, Ch 6)
 3. Gifts, discounts and help offered to the business are received and logged too — refusing them blocks the channel.
 
@@ -152,7 +152,7 @@ Bless it as it goes: *“Go out with my blessing and return multiplied.”* (not
 
 | Check | Law | Pass when |
 | --- | --- | --- |
-| Tithe outstanding is zero, or scheduled with a recipient chosen | 6 | `/tithe report` shows nothing owed past the tithing window |
+| Mercury synced; Tithe account given out; every gift has its lead recorded | 6, 7, 13 | `/tithe report` shows nothing sitting past 7 days and no gift without a lead |
 | Every bill this week paid with a blessing, none resented | 6, 7 | Yes, honestly |
 | Words: anything said about this plan in lack, fear or complaint? | 2 | Revoked and replaced |
 | Anyone condemned this week — staff, client, competitor? | 4, 8 | Blessed by name |
@@ -164,7 +164,7 @@ Write the review as three lines in the plan file: what was sent out, what came b
 
 ### Monthly — Laws 5, 6, 7, 15
 
-- **Tithe reconciliation.** Run `/tithe report`. Every unit of tithe due is given or has a named recipient and date.
+- **Close the month on net profit.** Take net profit from the books, run `/tithe close-month`, and move any top-up into the Tithe account the same day. Check the sweep rate against what the report says would have matched.
 - **Clear congestion.** One drawer, file, stock line or idle asset per active plan: used, sold or released.
 - **Finish one thing.** One unfinished item per plan, completed.
 - **Forgiveness list.** Anyone this plan has given grievance — name them, release them, release yourself.
@@ -184,7 +184,7 @@ When the plan delivers, or is let go:
 
 ---
 
-## The tithe — rules for the ledger
+## The tithe — how it works
 
 Shinn's own words on it are short, and the rules below stay inside them:
 
@@ -192,21 +192,48 @@ Shinn's own words on it are short, and the rules below stay inside them:
 
 > But the gift or tithe must be given with love and cheerfulness, for “God loveth a cheerful giver.” — Ch 8
 
+> Money is God in manifestation, as freedom from want and limitation, but it must be always kept in circulation and put to right uses. Hoarding and saving react with grim vengeance. — Ch 7
+
+### The three movements
+
+1. **Set apart as it lands (gross).** A dedicated **Tithe** account sits beside the operating account in Mercury. An auto-transfer rule moves a fixed percentage of every incoming transaction into it, in real time. The percentage — the *sweep rate* — is set so that it comes out close to 10% of net profit: **sweep rate = 10% × expected net margin**. At a 50% margin that is 5% of gross. Nobody decides, deposit by deposit, whether we can afford it (Law 6).
+2. **Settle on net profit (monthly).** At month end, net profit comes from the books. Tithe due = 10% of net profit; nothing on a month that made a loss. If less was set apart than is due, the difference is moved in as a **top-up** that day. If more was set apart, it stays given: the excess is carried as credit and **nothing set apart is ever taken back**. The report shows what sweep rate would have matched the last three months, so the rate can be corrected.
+3. **Give it out promptly.** The Tithe account is a channel, not a store. Money that sits there is not in use (Law 7). Everything that lands in it is given within **7 days**. The report flags anything older as *not in use*.
+
+The true-up is what makes the automation safe. Mercury's rule sweeps every incoming transaction — including loan draws, tax refunds and transfers in from our own savings. Those over-sweeps are not errors to chase; they become credit against the month's tithe on net profit.
+
+### Rules
+
 | Rule | Setting | Source |
 | --- | --- | --- |
 | **Rate** | 10% | "one-tenth of one's income" — Ch 8 |
-| **Basis** | Gross income received, at the moment it lands — before costs. *Pending C.J.'s confirmation; see note below.* | Ch 8 says "income" and does not define it for a business. Gross is the plainest reading, and the codified Law 6 says to give on a fixed proportion "without deciding each time whether you can afford it." |
-| **What counts as income** | Every sum received: sales, fees, commissions, gifts, refunds of overpayment, windfalls | (applied) |
-| **What does not** | Money that is not ours: loans drawn, sales tax or VAT collected, client funds held in trust, transfers between our own accounts | (applied) — and a professional's call; see below |
-| **Timing** | Given within 30 days of receipt; never left to accumulate into a sum that starts to feel too large to give | (applied) Law 7: money held back is not in use |
+| **Basis** | Net profit, settled monthly. C.J.'s decision, 2026-12-10 | Ch 8 does not define "income" for a business |
+| **Set-aside** | Sweep rate of every gross receipt, moved the moment it lands | (applied) Law 6: a fixed proportion, not decided each time |
+| **Over-set-aside** | Stays given; carried as credit | (applied) Law 6: what has gone out is not withheld back |
+| **Timing** | Given out within 7 days of landing in the Tithe account | C.J.: it "must be 'in use'" — Law 7 |
 | **To whom** | By definite lead, not by habit. Ask: *“Infinite Spirit, reveal to me the way, let me know if there is anything for me to do.”* (Ch 8) Record the lead with the gift | Ch 8: her example gave a hundred dollars to "a certain friend (who had helped her spiritually)" on a lead she then confirmed |
+| **A standing lead** | If a lead names a recipient to give to regularly, it can become a scheduled payment from the Tithe account — and is asked about again each quarter | (applied) |
 | **How** | With love and cheerfulness, no strings, not to buy an outcome | Ch 8; Law 6 |
-| **Never** | Given resentfully, given to be seen, withheld "until we have more" | Law 6 "How it gets broken" |
+| **Never** | Given resentfully, given to be seen, left in the account "until we know where it should go" | Law 6, Law 7 |
 
-**What needs a professional.** Tithing from a company is a financial and tax decision as well as a spiritual one. Before the ledger goes live, an accountant should confirm: whether gifts are made by the company or by C.J. personally from drawings; how they are treated for tax (in most places only gifts to registered charities attract relief; gifts to individuals do not); and that VAT, loans and client money are correctly excluded from the basis. The laws say *give*; they do not say how to book it.
+### What is automated and what is not
+
+| Step | Who does it |
+| --- | --- |
+| Set apart the sweep rate of each deposit | Mercury auto-transfer rule — automatic |
+| Record receipts, set-asides and gifts in the ledger | `ledger/mercury_sync.py`, read-only — run weekly, or on a schedule |
+| Work out tithe due on net profit, top-up or credit | `/tithe close-month` — monthly, with net profit from the books |
+| Move a top-up into the Tithe account | C.J., in Mercury |
+| Choose each recipient | C.J., by lead. This is not automated: a lead cannot be |
+| Send each gift | C.J., in Mercury. Can later be queued by API for approval in the app |
+| Record the lead on each gift | `/tithe lead` |
+
+### What needs a professional
+
+Tithing from a company is a financial and tax decision as well as a spiritual one. Before this goes live, an accountant should confirm: whether gifts are made by the company or by C.J. personally from drawings; how they are treated for tax (in most places only gifts to registered charities attract relief; gifts to individuals do not); and which net profit figure to use each month (cash or accrual, before or after tax). The laws say *give*; they do not say how to book it.
 
 ---
 
 ## What "aligned" means, in one line
 
-A plan is aligned when its Gate is all pass, every functional part has its law action written beside it, the tithe ledger owes nothing past its window, and the weekly review is being kept.
+A plan is aligned when its Gate is all pass, every functional part has its law action written beside it, no top-up is owed, nothing sits in the Tithe account past its window, and the weekly review is being kept.

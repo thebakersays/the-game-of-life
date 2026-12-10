@@ -1,6 +1,14 @@
 {
   "tithe_rate": "0.10",
-  "basis": "gross",
-  "currency": "",
-  "window_days": 30
+  "basis": "net_profit",
+  "sweep_rate": "0.05",
+  "currency": "USD",
+  "distribute_within_days": 7,
+  "mode": "mercury",
+  "mercury": {
+    "operating_account_id": "",
+    "tithe_account_id": "",
+    "exclude_counterparties": [],
+    "sync_start": ""
+  }
 }

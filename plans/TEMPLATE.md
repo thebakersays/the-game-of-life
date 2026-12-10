@@ -51,7 +51,7 @@ All sixteen must pass before status moves to `gated`. Re-run when the plan chang
 | Offer & price | | Perfect service for perfect pay (3, 4) | this file |
 | Money in | target, date | Channel not named; every receipt logged and tithed (6, 8) | `ledger/income.csv` |
 | Money out | budget | Bills paid with a blessing; spent fearlessly, with wisdom (6, 7) | weekly review |
-| Tithe | 10% of income | Recipients by lead (6, 13) | `ledger/allocations.csv` |
+| Tithe | 10% of net profit, swept from gross | Recipients by lead (6, 13) | `ledger/allocations.csv` |
 | People | | Each blessed by name; no condemnation (16, 4) | weekly review |
 | Competitors | | Blessed by name; willing not to win if not the divine idea (9) | weekly review |
 | Messaging | | Heal, bless or prosper; no fear-selling (2, 4) | this file |
@@ -85,7 +85,7 @@ All sixteen must pass before status moves to `gated`. Re-run when the plan chang
 
 ### Weekly review
 
-<!-- One entry per week, newest first. Three lines: sent out / came back / corrected. Tithe outstanding from `/tithe report --plan <slug>`. -->
+<!-- One entry per week, newest first. Three lines: sent out / came back / corrected. Plan income and set-aside from `/tithe report --plan <slug>`. -->
 
 ### Monthly review
 

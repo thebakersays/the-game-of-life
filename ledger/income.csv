@@ -1,1 +1,1 @@
-id,date,plan,source,amount,currency,tithe_rate,tithe_due,notes
+id,date,plan,source,amount,currency,set_aside,ref,notes
