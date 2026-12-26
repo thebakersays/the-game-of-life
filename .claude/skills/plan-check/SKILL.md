@@ -22,6 +22,7 @@ Work it **as a conversation, one stage at a time**.
 2. **The Gate.** Put the sixteen questions to him in four groups of four (Laws 1–4, 5–8, 9–12, 13–16). For each answer, say pass or fail and why, citing the law by number and name and a verbatim quote from `book/` with its chapter. A fail stops the Gate: give the law's ceremony and come back to it. A plan that breaks a line of `business/CHARTER.md` fails the Gate on that law. Do not mark a pass he has not earned.
 3. **Go / no-go.** Once all sixteen pass, the commit decision runs through `/decide`. Link that entry in the plan file.
 4. **Build.** Walk the functional parts in the framework's Stage 3 table. For each: what the plan does, the law action beside it, its one named owner, and where it is tracked. A part that does not apply is *n/a* with one line why. Set at least one ditch per milestone.
+5. **Action list.** Break the milestones into actions with him: owner, due date, and the one law each most leans on. Leave *Before* blank; he answers it when he takes the action.
 
 ## Writing it
 

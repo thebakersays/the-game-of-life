@@ -150,6 +150,26 @@ Her words behind the overlay:
 
 These run for the life of every active plan. They are what "following the laws" means day to day.
 
+### On every action — all sixteen laws
+
+The Gate tests the plan once. This tests each action in it, so the laws hold while the work is being done. It is for every line of the plan's action list; routine tasks need only the *Before* questions, which take a minute. The three moments are ours (applied); the laws are hers.
+
+| Moment | Ask or do | Laws |
+| --- | --- | --- |
+| **Before** | Fear or faith? Am I choosing this, or escaping something? | 9 |
+| | Is it the right outcome I am asking for, or a named one? Am I leaning on one channel? | 8, 14 |
+| | Would I accept this back exactly as I am sending it? Is it collecting a debt, or punishing anyone? | 4, 5, 16 |
+| | Do I have a lead? If I cannot see clearly, cast the burden and wait. | 11, 13 |
+| | See it finished. Speak the plan statement. Give thanks that it is done. | 1, 3, 12 |
+| **During** | Dig the ditch: one physical preparation made before the evidence. | 10 |
+| | Speak of it only to heal, bless or prosper. | 2 |
+| | Bless what goes out, receive what is offered, and use what we already have. | 6, 7 |
+| **After** | Finish it fully before starting the next. | 15 |
+
+A *Before* question that fails stops that action, not the whole plan: work the law's *At the decision* line, then ask again. If the same law stops three actions, re-run the Gate (applied).
+
+> The vision and action must go hand in hand — Ch 8
+
 ### On every receipt of money — Laws 6, 8, 12
 
 1. Nothing to do by hand: Mercury's auto-transfer rule moves the set-aside share into the Tithe account as the money lands, and the weekly sync records the receipt in `ledger/income.csv`. (Money received outside Mercury: `/tithe in`.)
@@ -176,7 +196,11 @@ Bless it as it goes: *“Go out with my blessing and return multiplied.”* (not
 | Mercury synced; Tithe account given out; every gift has its lead recorded | 6, 7, 13 | `/tithe report` shows nothing sitting past 7 days and no gift without a lead |
 | Every bill this week paid with a blessing, none resented | 6, 7 | Yes, honestly |
 | Words: anything said about this plan in lack, fear or complaint? | 2 | Revoked and replaced |
-| Anyone condemned this week — staff, client, competitor? | 4, 8 | Blessed by name |
+| Anyone condemned this week — staff, client, competitor? | 4, 16 | Blessed by name |
+| Still picturing it finished, and speaking the statement as written — not rehearsing how it fails? | 1, 3 | Yes, or the picture and statement are restored |
+| Every ditch due this week dug? | 10 | Marked done in the plan file |
+| Has the plan narrowed to one named client, person or channel? | 8, 14 | Restated as the right one, "or its equivalent" |
+| Still work we love, using our talent? | 15, 16 | Yes, honestly |
 | Leads received, and were they obeyed at once? | 13 | Every lead acted on or consciously declined |
 | Anything being resisted or fled? | 9 | Named and blessed |
 | Things looking worst? | 11, 12 | Praise increased, not effort. Burden cast. |

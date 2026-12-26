@@ -79,6 +79,14 @@ Every part has one named owner, who carries out its law action and reports on it
 
 ## 4. Execution
 
+### Action list
+
+Each action is taken through *On every action* in `plans/FRAMEWORK.md`. **Law** is the one this action most leans on. **Before** is `clear` once its questions pass, or the number of the law being worked.
+
+| Action | Owner | Due | Law | Before | Done |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
 ### Leads log
 
 | Date | Lead (how it came) | Acted on |
@@ -92,7 +100,7 @@ Every part has one named owner, who carries out its law action and reports on it
 - **Sent out:** …
 - **Came back:** …
 - **Corrected:** …
-- Checks: words ✓/✗ · condemnation ✓/✗ · leads obeyed ✓/✗ · resisting/fleeing ✓/✗ · ditches ✓/✗
+- Checks: words ✓/✗ · condemnation ✓/✗ · leads obeyed ✓/✗ · resisting/fleeing ✓/✗ · ditches ✓/✗ · picture & statement ✓/✗ · right not named ✓/✗ · love the work ✓/✗
 -->
 
 ### Monthly review
