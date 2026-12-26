@@ -15,10 +15,11 @@ The cadences are defined in `plans/FRAMEWORK.md` (Stage 4) and the business-leve
 
 ## Weekly — one plan at a time, as a conversation
 
-For each active plan, ask these in two short groups and wait for his answers. Do not answer for him.
+For each active plan, ask these in three short groups and wait for his answers. Do not answer for him.
 
 - **Money and leads:** Anything sitting in the Tithe account, and where is it going (lead)? Every bill paid with a blessing? Leads received this week — obeyed at once? Ditches due this week — dug?
 - **Words and people:** Anything said about this plan in lack, fear or complaint? Anyone condemned — staff, client, competitor? Anything being resisted or run from? Is it looking worst? (If so: praise up, effort steady, cast the burden.)
+- **Picture and aim:** Still seeing it finished, and speaking the statement as written? Has it narrowed to one named client, person or channel? Still work he loves? Which actions on the list were done, and did any stop at a law?
 
 Each workstream owner's part is covered by asking about their row of the overlay table.
 
